@@ -6,13 +6,13 @@ public:
         mid=l+(r-l);
         if(nums[mid]==t)return true;
         if(nums[mid]>nums[r]){
-            if(t>nums[l]&&t<nums[mid]){
+            if(t>=nums[l]&&t<nums[mid]){
                 r=mid-1;
             }else{
                 l=mid+1;
             }
         }else{
-            if(t>nums[mid]&&t<nums[r]){
+            if(t>nums[mid]&&t<=nums[r]){
                 l=mid+1;
             }else{
                 r=mid-1;
