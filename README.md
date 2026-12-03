@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/VedantVallal/DSA_LEETCODE/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/VedantVallal/DSA_LEETCODE/tree/master/0031-next-permutation) |
 | [0048-rotate-image](https://github.com/VedantVallal/DSA_LEETCODE/tree/master/0048-rotate-image) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/VedantVallal/DSA_LEETCODE/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0118-pascals-triangle](https://github.com/VedantVallal/DSA_LEETCODE/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/VedantVallal/DSA_LEETCODE/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/VedantVallal/DSA_LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -120,4 +121,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/VedantVallal/DSA_LEETCODE/tree/master/0048-rotate-image) |
+## Binary Search
+|  |
+| ------- |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/VedantVallal/DSA_LEETCODE/tree/master/0081-search-in-rotated-sorted-array-ii) |
 <!---LeetCode Topics End-->
